@@ -1,0 +1,11 @@
+name: "Sofia"
+description: "Sofia is a WhatsApp assistant for small businesses that drafts captions from photos, schedules social posts and reports results."
+source_url: "https://www.sofia-post.com/en/integrations/whatsapp"
+category: "Chatbots & Automation"
+tags:
+  - "freemium"
+  - "conversational-ai"
+  - "smb"
+icon_url: "https://icons.duckduckgo.com/ip3/www.sofia-post.com.ico"
+markdown: "## Overview\n\nBusiness owners link their phone number to Sofia and send photos in a WhatsApp conversation. They can ask the assistant to draft captions, schedule posts for connected social networks and report how those posts performed.\n\n## Pricing\n\nThe free plan includes WhatsApp access and four posts per network per month.\n\n## Links\n\n- WhatsApp integration: <https://www.sofia-post.com/en/integrations/whatsapp>\n- Pricing: <https://www.sofia-post.com/en/pricing>\n"
+updated_at: "2026-12-27 02:49"
